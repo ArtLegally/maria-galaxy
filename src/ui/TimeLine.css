@@ -1,0 +1,138 @@
+/* BACKDROP */
+.timeline-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 5, 15, 0.65);
+  backdrop-filter: blur(12px);
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* MODAL */
+.timeline-modal {
+  width: min(1000px, 90vw);
+  max-height: 80vh;
+  padding: 28px;
+  border-radius: 28px;
+
+  background: rgba(20, 20, 40, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.timeline-header h2 {
+  margin: 0;
+  color: white;
+  font-weight: 500;
+}
+
+.timeline-close {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.timeline-close:hover {
+  opacity: 1;
+}
+
+/* CONTENT */
+.timeline-content {
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+/* INNER */
+.timeline-inner {
+  position: relative;
+  padding: 40px 0;
+}
+
+/* LINE */
+.timeline-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  transform: translateX(-50%);
+  background: linear-gradient(
+    to bottom,
+    rgba(255,255,255,0),
+    rgba(255,255,255,0.35),
+    rgba(255,255,255,0.35),
+    rgba(255,255,255,0)
+  );
+}
+
+/* ITEM */
+.timeline-item {
+  position: relative;
+  width: 50%;
+  padding: 16px 32px;
+  box-sizing: border-box;
+}
+
+.timeline-item.left {
+  text-align: right;
+}
+
+.timeline-item.right {
+  left: 50%;
+}
+
+/* DOT */
+.timeline-dot {
+  position: absolute;
+  top: 32px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 0 12px rgba(255,255,255,0.8);
+}
+
+.timeline-item.left .timeline-dot {
+  right: -8px;
+}
+
+.timeline-item.right .timeline-dot {
+  left: -8px;
+}
+
+/* CARD */
+.timeline-card {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 16px;
+  padding: 14px 18px;
+  color: white;
+}
+
+.timeline-date {
+  font-size: 13px;
+  opacity: 0.6;
+  margin-bottom: 6px;
+}
+
+.timeline-text {
+  font-size: 15px;
+  line-height: 1.5;
+}

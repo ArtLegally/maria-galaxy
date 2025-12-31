@@ -1,0 +1,78 @@
+{
+  "hash": "85b54a97",
+  "configHash": "8aa08922",
+  "lockfileHash": "77dfaf3a",
+  "browserHash": "f47106cc",
+  "optimized": {
+    "@react-three/drei": {
+      "src": "../../node_modules/@react-three/drei/index.js",
+      "file": "@react-three_drei.js",
+      "fileHash": "41d08a6f",
+      "needsInterop": false
+    },
+    "@react-three/fiber": {
+      "src": "../../node_modules/@react-three/fiber/dist/react-three-fiber.esm.js",
+      "file": "@react-three_fiber.js",
+      "fileHash": "46091dc1",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "72feb459",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "8b4b1cb6",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "2b9b0916",
+      "needsInterop": true
+    },
+    "three": {
+      "src": "../../node_modules/three/build/three.module.js",
+      "file": "three.js",
+      "fileHash": "3da91eb6",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-DUEDWNxO": {
+      "file": "chunk-DUEDWNxO.js",
+      "isDynamicEntry": false
+    },
+    "client-CkwzQWkC": {
+      "file": "client-CkwzQWkC.js",
+      "isDynamicEntry": false
+    },
+    "hls-ChCELP2q": {
+      "file": "hls-ChCELP2q.js",
+      "isDynamicEntry": true
+    },
+    "hls-D980t06Y": {
+      "file": "hls-D980t06Y.js",
+      "isDynamicEntry": false
+    },
+    "react-three-fiber.esm-DCJSwsun": {
+      "file": "react-three-fiber.esm-DCJSwsun.js",
+      "isDynamicEntry": false
+    },
+    "react-x9Y-BYRK": {
+      "file": "react-x9Y-BYRK.js",
+      "isDynamicEntry": false
+    },
+    "three.module-B7xdZXDH": {
+      "file": "three.module-B7xdZXDH.js",
+      "isDynamicEntry": false
+    },
+    "vision_bundle-CtsOj-Z6": {
+      "file": "vision_bundle-CtsOj-Z6.js",
+      "isDynamicEntry": true
+    }
+  }
+}
